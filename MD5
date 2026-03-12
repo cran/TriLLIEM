@@ -1,4 +1,4 @@
-b9f3a36f5c1b2db3a46d1f91ca022598 *DESCRIPTION
+dd3eeddbbfc1a0d59a964c3ed2ef64bb *DESCRIPTION
 d7acdf8f160941fb06b460fab2b53014 *LICENSE
 e62741d7a86798577879b35e2db2603b *NAMESPACE
 576c070639a71f69850ea70b59ce9c87 *R/TriLLIEM.R
@@ -17,7 +17,7 @@ ca7760e5c61ac6dee40b4d6535317d04 *R/sysdata.rda
 bf65d8983f9782dbc44e3be12f419597 *R/utils.R
 207008ac81d8837affbf2060e7f004fd *R/vcov.TriLLIEM.R
 321afb3d9c0cdfb0301224d5ed56a283 *README.md
-08f2d6e302c3a1287473135ddcaed144 *build/partial.rdb
+c3f428956f06bfdf2703adf82c46e533 *build/partial.rdb
 a1a304096b3f579cd55f33a10c48f1c2 *build/vignette.rds
 295de2397a814822be4dcdff2bdd9580 *data/example_dat4R.rda
 58cec2107ddf3c391e27ab5f558fa706 *inst/REFERENCES.bib
@@ -41,9 +41,9 @@ bf386e01b2ac27fdd646f6d14993b189 *tests/testthat/_snaps/anova.TriLLIEM.md
 c86960ca0902004c8e45062dbea3a8ba *tests/testthat/_snaps/fullview.md
 a3faf5dd02c2d1bc6ed72124954812b2 *tests/testthat/_snaps/simulate.md
 9ce8a38170e55beac722458122587c1e *tests/testthat/_snaps/summary.TriLLIEM.md
-1605ce1bdf8e7ccf1bd776360a6c04b4 *tests/testthat/test-TriLLIEM.R
-3d3f1c910107d0eeebfdf61e74c7bb47 *tests/testthat/test-anova.TriLLIEM.R
-d24f1581b669a95612b28b943eb5469a *tests/testthat/test-fullview.R
-164c6a23977245d55026312cbc9999d6 *tests/testthat/test-simulate.R
-6fd59562ae990b8c4ffe1b12e7be51a0 *tests/testthat/test-summary.TriLLIEM.R
+c4d27f5cdee16c69816dedd0f17f3fdb *tests/testthat/test-TriLLIEM.R
+a546b267cb3ba74e156be0263f2d2173 *tests/testthat/test-anova.TriLLIEM.R
+fcace37068ffbe9c2ebdc89f36c147f5 *tests/testthat/test-fullview.R
+117af465dd6f95ba7330f16144c350e6 *tests/testthat/test-simulate.R
+45a107634ecf42e2a8b2926d1e311647 *tests/testthat/test-summary.TriLLIEM.R
 37b14873417737fbaa5a5d50989ee8e0 *vignettes/TriLLIEM.Rmd
